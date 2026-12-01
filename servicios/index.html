@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Servicios · Hatts Diseños</title>
+<meta name="description" content="Creamos páginas web para clínicas, estéticas, gastronomía, estudios y emprendimientos. Precios claros y pago único.">
+<meta name="theme-color" content="#1d2024">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#1d2024;--a:#3b6b5e;--a2:#2f574c;--bg:#f4f5f5;--l:#dcdfe1;--m:#5c6369;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:80px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{font:16px/1.65 "Hanken Grotesk",system-ui,sans-serif;color:var(--g);background:#fff}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:700;line-height:1.1;letter-spacing:-.02em}
+a{color:inherit}:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+.w{max-width:1140px;margin:0 auto;padding-left:20px;padding-right:20px}
+section{padding-top:68px;padding-bottom:68px}
+h2{font-size:clamp(1.75rem,4.6vw,2.5rem);margin-bottom:12px}
+.lead{color:var(--m);max-width:60ch;margin-bottom:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:8px;font:700 1rem "Hanken Grotesk",sans-serif;text-decoration:none;border:2px solid var(--g);background:var(--g);color:#fff;cursor:pointer}
+.btn:hover{background:#000;border-color:#000}
+.btn.o{background:transparent;color:var(--g)}.btn.o:hover{background:var(--g);color:#fff}
+.btn.wh{background:#fff;color:var(--g);border-color:#fff}.btn.wh:hover{background:var(--bg)}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--l)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 1.3rem "Bricolage Grotesque",sans-serif}
+.logo svg{width:34px;height:34px}.logo img{height:34px}
+nav{display:none;align-items:center;gap:22px}
+nav a{text-decoration:none;font-weight:500;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a.act{border-color:var(--a)}
+nav a.btn{border:2px solid var(--g);padding:0 18px;min-height:42px;color:#fff}
+.mb{background:none;border:0;font-size:1.7rem;color:var(--g);padding:8px;cursor:pointer}
+nav.on{display:flex;flex-direction:column;align-items:stretch;gap:0;position:absolute;top:68px;left:0;right:0;background:#fff;border-bottom:1px solid var(--l);padding:8px 20px 18px}
+nav.on a{padding:12px 0}nav.on a.btn{margin-top:10px;justify-content:center}
+.hero{background:var(--bg);padding:0}
+.hg{display:grid;gap:44px;padding-top:56px;padding-bottom:72px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,7vw,4rem);margin-bottom:18px;max-width:15ch}
+.hero p{color:var(--m);max-width:50ch;margin-bottom:28px;font-size:1.1rem}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.tabs button{font:500 .9rem "Hanken Grotesk",sans-serif;border:1px solid var(--l);background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer;color:var(--g)}
+.tabs button[aria-pressed=true]{background:var(--g);color:#fff;border-color:var(--g)}
+.bf{background:#fff;border:1px solid var(--l);border-radius:14px;overflow:hidden;height:340px;box-shadow:0 18px 40px -22px rgba(29,32,36,.4)}
+.bar{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid var(--l);background:#fafafa}.bar i{width:9px;height:9px;border-radius:50%;background:var(--l)}
+.mk{display:grid;gap:9px;padding:14px}.mk div{background:#e8eaec;border-radius:6px}.mk .d{background:var(--g)}.mk .a{background:var(--a)}
+.mk .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:none}.mk .g3 div{height:44px}
+.cap{font-size:.85rem;color:var(--m);margin-top:10px}
+.neg{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0 36px}
+.neg div{padding:18px 0;border-top:1px solid var(--l)}.neg h3{font-size:1.2rem;margin-bottom:4px}.neg p{color:var(--m);font-size:.95rem}
+.alt{background:var(--bg)}
+.pg{display:grid;gap:20px}
+.pn{border:1px solid var(--g);border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:12px;background:#fff}
+.pn.k{background:var(--g);color:#fff}
+.pn h3{font-size:1.4rem}.pn .pr{font:700 2rem "Bricolage Grotesque",sans-serif}.pn .pr small{font:500 .9rem "Hanken Grotesk",sans-serif;opacity:.7}
+.pn p{color:var(--m)}.pn.k p{color:#c9cdd1}
+.pn ul{list-style:none;display:grid;gap:7px;flex:1;font-size:.95rem}
+.pn li{padding-left:20px;position:relative}.pn li::before{content:"";position:absolute;left:0;top:.6em;width:10px;height:5px;border-left:2px solid var(--a);border-bottom:2px solid var(--a);transform:rotate(-45deg)}
+.pn.k li::before{border-color:#8fc2b3}
+.ex{margin-top:26px;display:grid;gap:14px;border-top:1px solid var(--l);padding-top:22px}
+.ex div{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}.ex span{color:var(--m)}
+.dm{display:grid;gap:30px}
+.dm article{display:grid;gap:10px;border-left:4px solid var(--a);padding-left:20px}
+.dm h3{font-size:1.4rem}.dm p{color:var(--m)}.dm .acts{margin-top:6px}
+.stp{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+.stp div{border-top:2px solid var(--g);padding-top:14px}.stp b{font:700 2rem "Bricolage Grotesque",sans-serif;color:var(--a)}.stp h3{font-size:1.15rem;margin:2px 0 4px}.stp p{color:var(--m);font-size:.95rem}
+.nos{display:grid;gap:40px}
+.mvv{display:grid;gap:20px}.mvv div{border-top:1px solid var(--l);padding-top:16px}.mvv h3{font-size:1.2rem;margin-bottom:4px}.mvv p{color:var(--m)}
+.dk{background:var(--g);color:#fff}.dk .lead,.dk p{color:#c9cdd1}
+.cd{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px}
+.cd div{border-top:2px solid var(--a);padding-top:14px}.cd h3{font-size:1.15rem;margin-bottom:4px;color:#fff}
+.dom{display:grid;gap:30px}
+.dom ul{list-style:none;display:grid;gap:8px;margin-top:12px}.dom li{padding-left:18px;position:relative;color:var(--m)}.dom li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;border-radius:50%;background:var(--a)}
+details{border-bottom:1px solid var(--l);padding:16px 0}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font-size:1.4rem;line-height:1}details[open] summary::after{content:"−"}
+details p{color:var(--m);margin-top:10px;max-width:62ch}
+.ct{display:grid;gap:36px}
+.fm{display:grid;gap:12px;background:#fff;border:1px solid var(--g);border-radius:14px;padding:24px}
+label{display:grid;gap:6px;font-weight:500;font-size:.92rem}
+input[type=text],select{height:48px;border:1px solid #aeb4b9;border-radius:8px;padding:0 14px;font:inherit;background:#fff;color:var(--g)}
+.er{color:#b3261e;font-size:.9rem;min-height:1.2em}
+footer{background:var(--g);color:#aab0b6;font-size:.9rem;padding-top:34px;padding-bottom:34px}footer b{color:#fff}
+.fab{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;width:56px;height:56px;border-radius:50%;background:#1fa855;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.fab svg{width:28px;height:28px;fill:#fff}
+@media(min-width:760px){.pg{grid-template-columns:repeat(3,1fr)}.dm{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){nav{display:flex}.mb{display:none}.hg{grid-template-columns:1.1fr 1fr}.nos{grid-template-columns:1fr 1fr}.ct,.dom{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<header><div class="w hd"><a class="logo" href="#inicio" id="lg"></a>
+<nav id="nav"><a href="#servicios">Servicios</a><a href="#modelos">Modelos</a><a href="#proceso">Proceso</a><a href="#nosotros">Nosotros</a><a href="#preguntas">Preguntas</a><a class="btn" href="#contacto">Pedir cotización</a></nav>
+<button class="mb" id="mb" aria-label="Abrir menú" aria-expanded="false">☰</button></div></header>
+<main>
+<section class="hero" id="inicio"><div class="w hg"><div>
+<h1>Páginas web para negocios que quieren ser encontrados.</h1>
+<p>Diseñamos páginas web para clínicas, estéticas, gastronomía, estudios y emprendimientos. Precios claros, pago único y entrega de todos los archivos.</p>
+<div class="acts"><a class="btn" href="#contacto">Pedir cotización</a><a class="btn o" href="#servicios">Ver precios</a></div></div>
+<div><div class="tabs" id="tb"></div><div class="bf"><div class="bar"><i></i><i></i><i></i></div><div class="mk" id="mk"></div></div><p class="cap" id="mc"></p></div></div></section>
+<section id="negocios"><div class="w"><h2>Para quién trabajamos</h2><p class="lead">Cualquier negocio que quiera mostrar lo que hace y recibir consultas por WhatsApp.</p><div class="neg" id="ng"></div></div></section>
+<section class="alt" id="servicios"><div class="w"><h2>Servicios y precios</h2><p class="lead">Pago único. Sin mensualidades obligatorias.</p><div class="pg" id="pg"></div>
+<div class="ex" id="ex"></div></div></section>
+<section id="modelos"><div class="w"><h2>Mirá cómo quedan</h2><p class="lead">Estos son dos modelos reales. Abrilos desde tu celular para ver cómo se adaptan.</p><div class="dm" id="dm"></div></div></section>
+<section class="alt" id="proceso"><div class="w"><h2>Cómo trabajamos</h2><p class="lead">Cuatro pasos, sin sorpresas.</p><div class="stp" id="ps"></div></div></section>
+<section id="nosotros"><div class="w nos"><div><h2>Nosotros</h2><p class="lead" id="nt" style="margin-bottom:0"></p></div><div class="mvv" id="mv"></div></div></section>
+<section class="dk" id="condiciones"><div class="w"><h2>Condiciones de pago</h2><p class="lead">Lo dejamos claro desde el principio, para trabajar tranquilos.</p><div class="cd" id="cd"></div></div></section>
+<section id="dominio"><div class="w dom"><div><h2>Tu página con tu propio nombre</h2><p class="lead" id="dt" style="margin-bottom:0"></p></div><div><h3 style="font-size:1.2rem">Para gestionarlo necesitamos</h3><ul id="dl"></ul></div></div></section>
+<section class="alt" id="preguntas"><div class="w"><h2>Preguntas frecuentes</h2><div id="fq" style="max-width:780px;margin-top:18px"></div></div></section>
+<section id="contacto"><div class="w ct"><div><h2>Pedí tu cotización</h2><p class="lead">Contanos qué necesitás. Se abre WhatsApp con tu mensaje listo y te respondemos con los pasos.</p><p style="color:var(--m)">También podés escribirnos directo al <a id="tl" href="#" style="font-weight:700"></a>.</p></div>
+<div class="fm"><label>Tu nombre<input type="text" id="fn" autocomplete="name"></label><label>Nombre de tu negocio<input type="text" id="fb"></label><label>Qué querés solicitar<select id="fs"></select></label><label>Tipo de negocio<select id="ft"></select></label><label>¿Querés dominio propio?<select id="fd"><option>No por ahora</option><option>Sí, quiero dominio propio</option><option>No sé, necesito información</option></select></label><p class="er" id="er" role="alert"></p><button class="btn" id="go">Enviar por WhatsApp</button></div></div></section>
+</main>
+<footer><div class="w"><p><b id="f1"></b> · <span id="f2"></span></p><p style="margin-top:6px">Páginas web para negocios en Paraguay.</p></div></footer>
+<a class="fab" id="fw" href="#" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.3 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1.1.1-3.5-.8-3-1.3-4.8-4.4-5-4.6-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6c-.2.2-.3.4-.1.7.7 1.1 1.5 1.9 2.7 2.5.3.2.5.1.7-.1l.8-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.4.1.2.1.8-.1 1.3z"/></svg></a>
+<script>
+/* ===== EDITÁ SOLO ESTE BLOQUE ===== */
+const CONFIG={
+marca:"Hatts Diseños",logoImg:"",wa:"595986605013",telTexto:"0986 60 50 13",
+demos:{simple:"https://hattsofc.github.io/hatts/demo-dentista.html",completo:"https://hattsofc.github.io/hatts/modelo-completo.html"},
+precios:{tarjeta:"30 USD",simple:"350.000 Gs.",completo:"450.000 Gs.",gestion:"100.000 Gs.",cambios:"15 USD"},
+plazo:"3 a 7 días hábiles",
+negocios:[["Clínicas y consultorios","Tratamientos, equipo, horarios y turnos por WhatsApp."],["Estéticas y belleza","Servicios, precios y agenda para tus clientas."],["Gastronomía","Menú digital, ubicación y pedidos por WhatsApp."],["Estudios profesionales","Abogados, contadores y arquitectos: presentá tu trabajo con seriedad."],["Emprendimientos","Catálogo de productos con botón de compra directa."],["Otros servicios","Si tenés un negocio y querés que te encuentren, conversemos."]],
+mision:"Ayudar a negocios paraguayos a actualizarse y mantenerse visibles, con páginas web claras, bonitas y accesibles.",
+vision:"Que cualquier negocio, grande o pequeño, tenga una presencia web profesional sin complicaciones.",
+valores:"Claridad en precios, responsabilidad en los plazos, cuidado del detalle y respeto por cada negocio.",
+nosotros:"Hatts Diseños se dedica a crear páginas web para clínicas, estéticas y servicios en general. Apuntamos a que cada negocio pueda mostrarse mejor, recibir más consultas y mantenerse en el mercado de forma más visible.",
+incluyen:["Diseño adaptado a celular y computadora","Botón de WhatsApp con mensaje predeterminado","Mapa y dirección clicables","Entrega de todos los archivos","Publicación en línea"],
+paquetes:[
+{n:"Tarjeta digital",p:"tarjeta",d:"Una pantalla con tus datos y enlaces, para compartir por WhatsApp.",l:["Tu logo, nombre y descripción","Botones a WhatsApp, Instagram y mapa","Se comparte con un solo link"]},
+{n:"Página simple",p:"simple",d:"Modelo 1: una página corta y clara, ideal para consultorios y negocios chicos.",l:["Servicios con precios orientativos","Reserva por WhatsApp","Horarios y mapa","Opiniones y preguntas frecuentes"],k:0},
+{n:"Sitio completo",p:"completo",d:"Modelo 2: un sitio con varias secciones y sucursales para negocios más grandes.",l:["Menú a cada sección","Nosotros, misión, visión y valores","Especialidades con imágenes","Sucursales, equipo y consejos","Formulario de cita"],k:1}],
+pasos:[["Consulta","Nos contás qué necesitás y elegimos el modelo."],["Pago inicial","El 50% por adelantado para reservar tu lugar."],["Diseño y revisión","Armamos tu página y la revisás antes de publicarla."],["Entrega","Pagás el saldo, publicamos y te entregamos todos los archivos."]],
+condiciones:[["50% antes de empezar","El pago inicial del 50% es obligatorio para comenzar el trabajo."],["Dominio propio, 100% por adelantado","El servicio de dominio se abona en su totalidad antes de gestionarlo."],["Sin reembolsos ni devoluciones","Una vez iniciado el trabajo, los pagos no se reembolsan."],["Cambios posteriores","Después de la entrega, cada pedido de hasta 4 cambios pequeños se cotiza aparte."]],
+dominioTxt:"Podés tener tu página en una dirección con el nombre de tu negocio, por ejemplo tunegocio.com.py. Nosotros gestionamos todo el trámite. Vos pagás el dominio directamente y a nosotros nos abonás un monto por la gestión. Este servicio es opcional y tiene un costo adicional.",
+dominioLista:["Nombre del negocio y dominio que querés","Razón social y RUC, si el negocio los tiene","Dirección y datos de contacto reales","Un email al que tengas acceso"],
+faq:[["¿Cuánto tarda?","Entre 3 y 7 días hábiles desde el pago inicial y la entrega de tus datos, fotos y textos."],["¿Qué necesito para empezar?","Nombre del negocio, logo si lo tenés, fotos, servicios con precios, horarios, dirección y tu WhatsApp."],["¿Tengo que pagar mensualidades?","No. El pago es único. Los cambios posteriores se cotizan aparte si los necesitás."],["¿La página se ve bien en el celular?","Sí. Todos los modelos están diseñados para celular y computadora."],["¿Puedo cambiar algo después?","Sí. Cada pedido de hasta 4 cambios pequeños tiene un costo adicional."],["¿Hacen reembolsos?","No. Por eso revisás tu página antes de publicarla."]]
+};
+/* ===== FIN DEL BLOQUE ===== */
+const $=id=>document.getElementById(id),C=CONFIG;
+const wa=m=>"https://wa.me/"+C.wa+"?text="+encodeURIComponent(m);
+document.title="Servicios · "+C.marca;
+$("lg").innerHTML=(C.logoImg?`<img src="${C.logoImg}" alt="${C.marca}">`:'<svg viewBox="0 0 40 40"><ellipse cx="20" cy="29" rx="16" ry="4.500" fill="#1d2024"/><path d="M9 27c0-9 3-17 11-17s11 8 11 17z" fill="#3b6b5e"/><rect x="9" y="22" width="22" height="3.500" fill="#1d2024"/></svg>')+`<span>${C.marca}</span>`;
+$("tl").textContent=C.telTexto;$("tl").href=wa("Hola, quiero consultar por una página web.");$("fw").href=wa("Hola, quiero consultar por una página web.");
+$("f1").textContent=C.marca;$("f2").textContent="WhatsApp "+C.telTexto;
+$("ng").innerHTML=C.negocios.map(n=>`<div><h3>${n[0]}</h3><p>${n[1]}</p></div>`).join("");
+$("pg").innerHTML=C.paquetes.map(p=>`<div class="pn${p.k==1?" k":""}"><h3>${p.n}</h3><div class="pr">${C.precios[p.p]} <small>pago único</small></div><p>${p.d}</p><ul>${p.l.map(x=>`<li>${x}</li>`).join("")}</ul><a class="btn ${p.k==1?"wh":"o"}" href="${wa("Hola, quiero cotizar: "+p.n+".")}">Pedir ${p.n.toLowerCase()}</a></div>`).join("");
+$("ex").innerHTML=`<div><b>Todos incluyen</b><span>${C.incluyen.join(". ")}.</span></div><div><b>Dominio propio (opcional)</b><span>Gestión: ${C.precios.gestion} más el costo del dominio</span></div><div><b>Cambios posteriores</b><span>${C.precios.cambios} por pedido de hasta 4 cambios pequeños</span></div><div><b>Plazo de entrega</b><span>${C.plazo}</span></div>`;
+$("dm").innerHTML=[["Página simple","Modelo 1: clínica dental. Una página corta con tratamientos, reserva por WhatsApp, horarios y mapa.",C.demos.simple],["Sitio completo","Modelo 2: clínica con sucursales. Menú por secciones, especialidades, equipo, consejos y formulario de cita.",C.demos.completo]].map(d=>`<article><h3>${d[0]}</h3><p>${d[1]}</p><div class="acts"><a class="btn" target="_blank" rel="noopener" href="${d[2]}">Ver modelo</a></div></article>`).join("");
+$("ps").innerHTML=C.pasos.map((p,i)=>`<div><b>${i+1}</b><h3>${p[0]}</h3><p>${p[1]}</p></div>`).join("");
+$("nt").textContent=C.nosotros;
+$("mv").innerHTML=[["Misión",C.mision],["Visión",C.vision],["Valores",C.valores]].map(m=>`<div><h3>${m[0]}</h3><p>${m[1]}</p></div>`).join("");
+$("cd").innerHTML=C.condiciones.map(c=>`<div><h3>${c[0]}</h3><p>${c[1]}</p></div>`).join("");
+$("dt").textContent=C.dominioTxt;$("dl").innerHTML=C.dominioLista.map(x=>`<li>${x}</li>`).join("");
+$("fq").innerHTML=C.faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
+$("fs").innerHTML=C.paquetes.map(p=>`<option>${p.n}</option>`).join("")+"<option>Todavía no sé</option>";
+$("ft").innerHTML=C.negocios.map(n=>`<option>${n[0]}</option>`).join("");
+const MK={0:'<div class="d" style="height:56px;width:56px;border-radius:50%;margin:0 auto"></div><div style="height:12px;width:50%;margin:0 auto"></div><div style="height:8px;width:70%;margin:0 auto"></div><div class="a" style="height:36px"></div><div style="height:36px"></div><div style="height:36px"></div><div style="height:36px"></div>',1:'<div class="d" style="height:96px"></div><div style="height:11px;width:60%"></div><div style="height:11px;width:82%"></div><div class="g3"><div></div><div></div><div></div></div><div class="g3"><div></div><div></div><div></div></div><div class="a" style="height:38px"></div><div class="d" style="height:14px"></div>',2:'<div class="d" style="height:16px"></div><div class="d" style="height:70px"></div><div class="g3"><div></div><div></div><div></div><div></div><div></div><div></div></div><div style="height:10px;width:70%"></div><div class="g3"><div></div><div></div><div></div></div><div class="a" style="height:28px"></div><div class="d" style="height:14px"></div>'};
+const TC=["Una pantalla con tus enlaces, para compartir por WhatsApp.","Una página corta y clara con reserva por WhatsApp.","Un sitio con menú, secciones y sucursales."];
+const tb=$("tb");C.paquetes.forEach((p,i)=>{const b=document.createElement("button");b.textContent=p.n;b.onclick=()=>sel(i);tb.appendChild(b)});
+function sel(i){[...tb.children].forEach((b,j)=>b.setAttribute("aria-pressed",i==j));$("mk").innerHTML=MK[i];$("mc").textContent=TC[i]}
+sel(1);
+$("go").onclick=()=>{const n=$("fn").value.trim();if(!n){$("er").textContent="Escribí tu nombre para continuar.";$("fn").focus();return}$("er").textContent="";const b=$("fb").value.trim();open(wa(`Hola, soy ${n}${b?" de "+b:""}. Quiero solicitar: ${$("fs").value}. Mi negocio es del rubro: ${$("ft").value}. Dominio propio: ${$("fd").value}.`),"_blank")};
+$("mb").onclick=()=>{const o=$("nav").classList.toggle("on");$("mb").setAttribute("aria-expanded",o)};
+$("nav").onclick=e=>{if(e.target.closest("a"))$("nav").classList.remove("on")};
+const L=[...document.querySelectorAll("nav a:not(.btn)")];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)L.forEach(a=>a.classList.toggle("act",a.getAttribute("href")=="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+document.querySelectorAll("main section[id]").forEach(s=>io.observe(s));
+</script></body></html>
