@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Clínica Meridiana · Odontología y Estética</title>
+<meta name="description" content="Odontología y estética dental en Asunción y Lambaré. Ortodoncia, implantes, blanqueamiento y más. Agendá tu cita por WhatsApp.">
+<meta name="theme-color" content="#0a1a38">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--n:#0a1a38;--b:#2c6fe0;--c:#17b5c6;--i:#eef4fb;--l:#d5e1f0;--m:#50617e;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:84px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{font:16px/1.65 Manrope,system-ui,sans-serif;color:var(--n);background:#fff}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;font-weight:600;line-height:1.15;letter-spacing:-.02em}
+a{color:inherit}:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+.w{max-width:1120px;margin:0 auto;padding-left:20px;padding-right:20px}
+section{padding-top:64px;padding-bottom:64px}
+h2{font-size:clamp(1.6rem,4.4vw,2.3rem);margin-bottom:12px}
+.lead{color:var(--m);max-width:62ch;margin-bottom:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:10px;font:700 1rem Manrope,sans-serif;text-decoration:none;border:2px solid var(--b);background:var(--b);color:#fff;cursor:pointer}
+.btn:hover{background:#2159bd;border-color:#2159bd}
+.btn.o{background:transparent;border-color:currentColor;color:inherit}.btn.o:hover{background:rgba(255,255,255,.12)}
+.top{background:#06122a;color:#bcd0ee;font-size:.85rem}
+.top .w{display:flex;flex-wrap:wrap;gap:4px 22px;justify-content:space-between;padding-top:8px;padding-bottom:8px}
+.top i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#7a8aa8;margin-right:6px}.top .ok i{background:#2fd28c}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--l)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 1.25rem Sora,sans-serif}
+.logo svg{width:32px;height:32px;fill:var(--b)}.logo small{display:block;font:500 .7rem Manrope,sans-serif;color:var(--m);margin-top:-2px}
+nav{display:none;align-items:center;gap:20px}
+nav a{text-decoration:none;font-weight:500;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a.act{border-color:var(--c)}
+nav .nv{background:var(--c);color:var(--n);font-size:.7rem;font-weight:700;border-radius:6px;padding:1px 6px;margin-left:4px}
+.mb{background:none;border:0;font-size:1.7rem;color:var(--n);padding:8px;cursor:pointer}
+nav.on{display:flex;flex-direction:column;align-items:stretch;gap:0;position:absolute;top:68px;left:0;right:0;background:#fff;border-bottom:1px solid var(--l);padding:8px 20px 18px}
+nav.on a{padding:12px 0;border-bottom:1px solid var(--i)}
+.hero{background:var(--n);color:#fff;overflow:hidden;padding:0}
+.hg{display:grid;gap:40px;padding-top:56px;padding-bottom:72px;align-items:center}
+.hero h1{font-size:clamp(2.1rem,6.5vw,3.5rem);margin-bottom:18px;max-width:16ch}
+.hero p{color:#bcd0ee;max-width:50ch;margin-bottom:28px;font-size:1.08rem}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.vis{position:relative;width:100%;max-width:340px;margin:0 auto;aspect-ratio:1}
+.vis svg{width:100%;height:100%}
+.scan{animation:sc 2.6s ease-in-out .5s both}
+@keyframes sc{0%{transform:translateY(-10px);opacity:0}15%,85%{opacity:1}100%{transform:translateY(300px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.scan{animation:none;opacity:0}}
+.chip{position:absolute;background:#fff;color:var(--n);border-radius:10px;padding:7px 12px;font-size:.82rem;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.ft{background:var(--i);padding:0}
+.ft .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px;padding-top:30px;padding-bottom:30px}
+.ft div{border-left:3px solid var(--c);padding-left:14px}.ft b{display:block;font-family:Sora,sans-serif}.ft span{color:var(--m);font-size:.92rem}
+.nos{display:grid;gap:40px}
+.cif{display:grid;grid-template-columns:1fr 1fr;gap:20px 12px;margin-top:26px}
+.cif b{display:block;font:600 1.9rem Sora,sans-serif;color:var(--b)}.cif span{color:var(--m);font-size:.92rem}
+.mvv{display:grid;gap:22px}
+.mv{display:flex;gap:16px;align-items:flex-start;border-top:1px solid var(--l);padding-top:18px}
+.ic{flex:none;width:52px;height:52px;border-radius:50%;background:var(--n);display:grid;place-items:center}
+.ic svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mv h3{font-size:1.1rem;margin-bottom:2px}.mv p{color:var(--m);font-size:.97rem}
+.alt{background:var(--i)}
+.spg{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:20px}
+.sp{background:#fff;border:1px solid var(--l);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.im{height:130px;display:grid;place-items:center;background:linear-gradient(135deg,hsl(var(--h) 65% 18%),hsl(calc(var(--h) + 25) 72% 38%))}
+.im svg{width:46px;height:46px;fill:#fff;opacity:.92}.im img{width:100%;height:100%;object-fit:cover}
+.sb{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.sb h3{font-size:1.1rem}.sb p{color:var(--m);font-size:.94rem;flex:1}.sb a{font-weight:700;color:var(--b);text-decoration:none}.sb a:hover{text-decoration:underline}
+.dk{background:var(--n);color:#fff}.dk .lead{color:#bcd0ee}
+.stp{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:28px}
+.stp div{border-top:2px solid var(--c);padding-top:14px}.stp b{font:600 2rem Sora,sans-serif;color:var(--c)}.stp h3{font-size:1.1rem;margin:2px 0 4px}.stp p{color:#bcd0ee;font-size:.95rem}
+.eq{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:6px 40px}
+.pe{display:flex;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--l)}
+.av{flex:none;width:62px;height:62px;border-radius:14px;background:linear-gradient(135deg,var(--n),var(--b));color:#fff;display:grid;place-items:center;font:600 1.3rem Sora,sans-serif;overflow:hidden}.av img{width:100%;height:100%;object-fit:cover}
+.pe h3{font-size:1.05rem}.pe p{color:var(--m);font-size:.92rem}
+.ct{display:grid;gap:36px}
+.fm{display:grid;gap:12px;background:#fff;border:1px solid var(--l);border-radius:16px;padding:24px}
+label{display:grid;gap:6px;font-weight:500;font-size:.92rem}
+input[type=text],select{height:48px;border:1px solid #9db3d1;border-radius:10px;padding:0 14px;font:inherit;background:#fff;color:var(--n)}
+.er{color:#b3261e;font-size:.9rem;min-height:1.2em}
+.pay{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.pay span{border:1px solid var(--n);border-radius:8px;padding:3px 12px;font-size:.88rem}
+.brg{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px}
+.br{border-left:4px solid var(--b);padding-left:20px}
+.br h3{font-size:1.3rem;margin-bottom:6px}.br p{color:var(--m);margin-bottom:4px}.br .acts{margin-top:14px}
+.br .btn.o{color:var(--n);border-color:var(--n)}.br .btn.o:hover{background:var(--i)}
+.opg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+blockquote{border-left:3px solid var(--c);padding-left:16px}blockquote cite{display:block;margin-top:8px;font-style:normal;font-weight:700;font-size:.92rem}
+.bl article{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding:18px 0;border-bottom:1px solid var(--l)}
+.bl h3{font-size:1.1rem;flex:1 1 320px}.bl span{color:var(--m);font-size:.88rem}
+.tg{background:var(--c);color:var(--n);font-weight:700;font-size:.75rem;border-radius:6px;padding:1px 8px}
+details{border-bottom:1px solid var(--l);padding:16px 0}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font-size:1.4rem;line-height:1}details[open] summary::after{content:"−"}
+details p{color:var(--m);margin-top:10px;max-width:62ch}
+.cta{background:var(--b);color:#fff;text-align:center}.cta h2{max-width:22ch;margin:0 auto 18px}.cta .btn{background:#fff;color:var(--n);border-color:#fff}
+footer{background:#06122a;color:#9fb4d6;font-size:.9rem;padding-top:36px;padding-bottom:36px}footer b{color:#fff}
+.fab{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;display:grid;gap:10px}
+.fab a{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.fab svg{width:26px;height:26px;fill:#fff}
+@media(min-width:900px){nav{display:flex}.mb{display:none}.hg{grid-template-columns:1.15fr 1fr}.nos{grid-template-columns:1fr 1fr}.ct{grid-template-columns:1fr 1.1fr}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="t" viewBox="0 0 24 24"><path d="M12 3.2C9.6 1.6 5.6 2 5.6 6.6c0 3 1.5 4.2 1.5 8.1 0 3 .7 6 2.3 6 1.8 0 1.2-4.2 2.6-4.2s.8 4.2 2.6 4.2c1.6 0 2.3-3 2.3-6 0-3.9 1.5-5.1 1.5-8.1C18.4 2 14.4 1.6 12 3.2z"/></symbol></svg>
+<div class="top"><div class="w"><span id="op"><i></i><span>Verificando horario</span></span><span id="tp"></span></div></div>
+<header><div class="w hd"><a class="logo" href="#inicio"><svg><use href="#t"/></svg><span id="nm">Clínica Meridiana<small id="lm"></small></span></a>
+<nav id="nav"><a href="#inicio">Inicio</a><a href="#nosotros">Nosotros</a><a href="#especialidades">Especialidades</a><a href="#equipo">Equipo</a><a href="#sucursales">Sucursales</a><a href="#blog">Consejos<span class="nv">Nuevo</span></a><a class="btn" id="hb" href="#cita" style="color:#fff;padding:0 18px;min-height:42px">Agendar cita</a></nav>
+<button class="mb" id="mb" aria-label="Abrir menú" aria-expanded="false">☰</button></div></header>
+<main>
+<section class="hero" id="inicio"><div class="w hg"><div>
+<h1>Odontología y estética con tecnología que se nota.</h1>
+<p id="hp"></p>
+<div class="acts"><a class="btn" href="#cita">Agendar cita</a><a class="btn o" href="#especialidades">Ver especialidades</a></div></div>
+<div class="vis"><svg viewBox="0 0 300 300" aria-hidden="true"><g fill="none" stroke="#17b5c6"><circle cx="150" cy="150" r="140" opacity=".25"/><circle cx="150" cy="150" r="104" opacity=".4"/><circle cx="150" cy="150" r="68" opacity=".7" stroke-dasharray="4 6"/></g><g transform="translate(95 95) scale(5)"><use href="#t" width="24" height="24" fill="#fff" x="0" y="0"/></g><rect class="scan" x="40" y="0" width="220" height="3" rx="2" fill="#17b5c6"/></svg>
+<span class="chip" style="top:8%;left:0">Diagnóstico digital</span><span class="chip" style="top:46%;right:-2%">Turnos puntuales</span><span class="chip" style="bottom:8%;left:8%">Tratamientos en cuotas</span></div></div></section>
+<div class="ft"><div class="w" id="ft"></div></div>
+<section id="nosotros"><div class="w nos"><div><h2>Nosotros</h2><p class="lead" id="no" style="margin-bottom:0"></p><div class="cif" id="cf"></div></div><div class="mvv" id="mv"></div></div></section>
+<section class="alt" id="especialidades"><div class="w"><h2>Especialidades</h2><p class="lead">Un equipo por cada área, para que te atienda quien más sabe de lo que necesitás.</p><div class="spg" id="sp"></div></div></section>
+<section class="dk" id="visita"><div class="w"><h2>Tu primera visita, en cuatro pasos</h2><p class="lead">Sabés qué va a pasar antes de venir.</p><div class="stp" id="ps"></div></div></section>
+<section id="equipo"><div class="w"><h2>Nuestro equipo</h2><p class="lead">Profesionales que te explican el plan antes de empezar.</p><div class="eq" id="eq"></div></div></section>
+<section class="alt" id="cita"><div class="w ct"><div><h2>Agendá tu cita</h2><p class="lead">Elegí la especialidad y la sucursal. Se abre WhatsApp con tu mensaje listo para enviar y te confirmamos el horario.</p><div class="pay"><span>Tarjetas de crédito y débito</span><span>Transferencia</span><span>Cuotas</span><span>Convenios con seguros</span></div></div>
+<div class="fm"><label>Nombre y apellido<input type="text" id="fn" autocomplete="name"></label><label>Especialidad<select id="fe"></select></label><label>Sucursal<select id="fs"></select></label><label>Día preferido<select id="fd"><option>Lunes</option><option>Martes</option><option>Miércoles</option><option>Jueves</option><option>Viernes</option><option>Sábado</option></select></label><label>Turno<select id="ft2"><option>Mañana</option><option>Tarde</option></select></label><p class="er" id="er" role="alert"></p><button class="btn" id="fb">Reservar por WhatsApp</button></div></div></section>
+<section id="sucursales"><div class="w"><h2>Sucursales</h2><p class="lead">Elegí la más cercana. Todas atienden con turno previo y urgencias.</p><div class="brg" id="br"></div></div></section>
+<section class="alt" id="opiniones"><div class="w"><h2>Lo que dicen los pacientes</h2><div class="opg" id="op2" style="margin-top:26px"></div></div></section>
+<section id="blog"><div class="w"><h2>Consejos de salud dental</h2><p class="lead">Respuestas breves a las dudas más comunes.</p><div class="bl" id="bl"></div></div></section>
+<section class="alt" id="faq"><div class="w"><h2>Preguntas frecuentes</h2><div id="fq" style="max-width:780px;margin-top:18px"></div></div></section>
+<section class="cta"><div class="w"><h2>Tu próxima consulta puede ser esta semana.</h2><a class="btn" id="cw" href="#">Escribir por WhatsApp</a></div></section>
+</main>
+<footer><div class="w"><p><b id="f1"></b> · <span id="f2"></span></p><p id="dm" style="margin-top:8px">Modelo de diseño por Hatts Diseños. Datos, precios y textos de ejemplo.</p></div></footer>
+<div class="fab"><a id="fm2" target="_blank" rel="noopener" href="#" style="background:#2c6fe0" aria-label="Cómo llegar"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></a><a id="fw" href="#" style="background:#1fa855" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.3 14c-.2.6-1.300 1.200-1.800 1.200-.5.100-1.100.100-3.500-.8-3-1.300-4.800-4.400-5-4.600-.1-.2-1.200-1.600-1.200-3s.8-2.100 1-2.400c.3-.3.600-.3.800-.3h.6c.2 0 .4 0 .6.500l.8 2c.1.200.1.400 0 .6l-.4.600c-.2.200-.3.400-.1.700.7 1.100 1.500 1.900 2.700 2.500.3.200.5.100.7-.1l.8-1c.2-.3.400-.2.700-.1l1.900.9c.3.100.5.200.5.400.100.200.100.800-.1 1.300z"/></svg></a></div>
+<script>
+/* ===== EDITÁ SOLO ESTE BLOQUE PARA CADA CLIENTE ===== */
+const CONFIG={
+nombre:"Clínica Meridiana",lema:"Odontología y Estética",demo:true,
+wa:"595981123456",tel:"+595986605013",telTexto:"+595 986 605 013",
+horarios:{1:[8,19],2:[8,19],3:[8,19],4:[8,19],5:[8,19],6:[8,13]},
+intro:"Cuidamos tu sonrisa con diagnóstico digital, especialistas por área y turnos que se respetan, en Asunción y Lambaré.",
+nosotros:"Somos una clínica que combina odontología clínica y estética en un solo lugar. Trabajamos con planes claros, precios informados desde la primera consulta y seguimiento después de cada tratamiento.",
+cifras:[["12","años de trayectoria"],["8.500+","pacientes atendidos"],["14","especialistas"],["2","sucursales"]],
+mision:"Que cada paciente entienda su tratamiento y salga de la consulta sin dudas.",
+vision:"Ser la clínica que las familias recomiendan por cómo las atendemos, no solo por lo que hacemos.",
+valores:"Confianza, respeto, transparencia, ética e innovación.",
+destacados:[["Diagnóstico digital","Radiografías y escaneo en la misma visita"],["Turnos puntuales","Te atendemos a la hora acordada"],["Plan por escrito","Con tiempos y valores desde el inicio"],["Pagos flexibles","Tarjetas, transferencia y cuotas"]],
+especialidades:[["Odontología general","Revisión, limpieza, caries y prevención.",""],["Ortodoncia","Brackets metálicos, estéticos y alineadores.",""],["Implantes","Planificación digital y seguimiento.",""],["Estética dental","Blanqueamiento, carillas y diseño de sonrisa.",""],["Endodoncia","Tratamiento de conducto sin dolor.",""],["Periodoncia","Cuidado de encías y mal aliento.",""],["Odontopediatría","Atención tranquila para chicos.",""],["Cirugía oral","Muelas del juicio y casos complejos.",""]],
+pasos:[["Reservás","Por WhatsApp o desde esta página, en menos de un minuto."],["Diagnóstico","Revisión completa con radiografía digital."],["Plan claro","Te explicamos opciones, tiempos y valores por escrito."],["Tratamiento","Empezamos cuando vos lo decidas, con seguimiento."]],
+equipo:[["Dra. Lucía Benítez","Directora. Rehabilitación oral",""],["Dr. Martín Ayala","Ortodoncia",""],["Dra. Camila Duarte","Odontopediatría",""],["Dr. Andrés Rojas","Implantes y cirugía oral",""]],
+sucursales:[["Casa Central","Av. Mariscal López 1234, Asunción","Lun a Vie 8:00 a 19:00. Sáb 8:00 a 13:00","https://www.google.com/maps/search/?api=1&query=Asunci%C3%B3n+Paraguay"],["Sucursal Lambaré","Av. Cacique Lambaré 820, Lambaré","Lun a Vie 8:00 a 18:00","https://www.google.com/maps/search/?api=1&query=Lambar%C3%A9+Paraguay"]],
+opiniones:[["Marta G.","Me atendieron puntual y me explicaron cada paso. Ya agendé mi próxima limpieza."],["Rodrigo S.","Fui por una urgencia un sábado y me recibieron enseguida. No sentí dolor."],["Familia Ortiz","Llevamos a los tres chicos y le perdieron el miedo al dentista."]],
+consejos:[["Cada cuánto conviene hacerse una limpieza dental","Prevención","3 min"],["Blanqueamiento: qué esperar y cuánto dura","Estética","4 min"],["Cómo cuidar tus brackets o alineadores","Ortodoncia","3 min"]],
+faq:[["¿Cómo reservo mi turno?","Por WhatsApp o con el formulario de esta página. Te confirmamos día y hora el mismo día."],["¿Cuánto cuesta la primera consulta?","La revisión inicial con diagnóstico tiene un valor informado al reservar y se descuenta si empezás el tratamiento."],["¿Tienen cuotas?","Sí. Aceptamos tarjetas, transferencias y financiación en cuotas."],["¿Atienden urgencias?","Sí. Escribinos por WhatsApp y te damos el primer turno disponible."]]
+};
+/* ===== FIN DEL BLOQUE ===== */
+const $=id=>document.getElementById(id),C=CONFIG;
+const wa=m=>"https://wa.me/"+C.wa+"?text="+encodeURIComponent(m);
+document.title=C.nombre+" · "+C.lema;
+$("nm").firstChild.nodeValue=C.nombre;$("lm").textContent=C.lema;$("hp").textContent=C.intro;
+$("no").textContent=C.nosotros;$("f1").textContent=C.nombre;$("f2").textContent=C.sucursales[0][1];
+$("tp").innerHTML='<a href="tel:'+C.tel+'">'+C.telTexto+'</a> · '+C.sucursales[0][1];
+["cw","fw"].forEach(i=>$(i).href=wa("Hola, quiero agendar una cita en "+C.nombre+"."));
+$("fm2").href=C.sucursales[0][3];
+$("ft").innerHTML=C.destacados.map(d=>`<div><b>${d[0]}</b><span>${d[1]}</span></div>`).join("");
+$("cf").innerHTML=C.cifras.map(c=>`<div><b>${c[0]}</b><span>${c[1]}</span></div>`).join("");
+const IC=['<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/>','<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>','<path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/>'];
+$("mv").innerHTML=[["Misión",C.mision],["Visión",C.vision],["Valores",C.valores]].map((m,i)=>`<div class="mv"><div class="ic"><svg viewBox="0 0 24 24">${IC[i]}</svg></div><div><h3>${m[0]}</h3><p>${m[1]}</p></div></div>`).join("");
+$("sp").innerHTML=C.especialidades.map((s,i)=>`<article class="sp"><div class="im" style="--h:${200+i*6}">${s[2]?`<img src="${s[2]}" alt="${s[0]}" loading="lazy">`:'<svg><use href="#t"/></svg>'}</div><div class="sb"><h3>${s[0]}</h3><p>${s[1]}</p><a href="${wa("Hola, quiero consultar por "+s[0]+" en "+C.nombre+".")}">Consultar por WhatsApp</a></div></article>`).join("");
+$("ps").innerHTML=C.pasos.map((p,i)=>`<div><b>${i+1}</b><h3>${p[0]}</h3><p>${p[1]}</p></div>`).join("");
+$("eq").innerHTML=C.equipo.map(e=>`<div class="pe"><div class="av">${e[2]?`<img src="${e[2]}" alt="${e[0]}">`:e[0].replace(/^Dra?\.\s/,"")[0]}</div><div><h3>${e[0]}</h3><p>${e[1]}</p></div></div>`).join("");
+$("fe").innerHTML=C.especialidades.map(s=>`<option>${s[0]}</option>`).join("");
+$("fs").innerHTML=C.sucursales.map(s=>`<option>${s[0]}</option>`).join("");
+$("br").innerHTML=C.sucursales.map(s=>`<div class="br"><h3>${s[0]}</h3><p>${s[1]}</p><p>${s[2]}</p><div class="acts"><a class="btn" target="_blank" rel="noopener" href="${s[3]}">Cómo llegar</a><a class="btn o" href="${wa("Hola, quiero agendar en "+s[0]+" ("+C.nombre+").")}">WhatsApp</a></div></div>`).join("");
+$("op2").innerHTML=C.opiniones.map(o=>`<blockquote>“${o[1]}”<cite>${o[0]}</cite></blockquote>`).join("");
+$("bl").innerHTML=C.consejos.map((c,i)=>`<article><h3>${c[0]}</h3>${i==0?'<span class="tg">Nuevo</span>':""}<span>${c[1]} · ${c[2]} de lectura</span></article>`).join("");
+$("fq").innerHTML=C.faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
+if(!C.demo)$("dm").remove();
+const now=new Date(),h=C.horarios[now.getDay()],hh=now.getHours()+now.getMinutes()/60,ab=h&&hh>=h[0]&&hh<h[1];
+$("op").className=ab?"ok":"";$("op").lastChild.textContent=ab?"Abierto ahora, hasta las "+h[1]+":00":"Cerrado ahora. Escribinos y te respondemos al abrir";
+$("fb").onclick=()=>{const n=$("fn").value.trim();if(!n){$("er").textContent="Escribí tu nombre para agendar.";$("fn").focus();return}$("er").textContent="";open(wa(`Hola, soy ${n}. Quiero agendar ${$("fe").value} en ${$("fs").value}. Prefiero el ${$("fd").value.toLowerCase()} por la ${$("ft2").value.toLowerCase()}.`),"_blank")};
+$("mb").onclick=()=>{const o=$("nav").classList.toggle("on");$("mb").setAttribute("aria-expanded",o)};
+$("nav").onclick=e=>{if(e.target.closest("a"))$("nav").classList.remove("on")};
+const L=[...document.querySelectorAll("nav a")];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)L.forEach(a=>a.classList.toggle("act",a.getAttribute("href")=="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+document.querySelectorAll("main section[id]").forEach(s=>io.observe(s));
+const ld=document.createElement("script");ld.type="application/ld+json";
+ld.textContent=JSON.stringify({"@context":"https://schema.org","@type":"Dentist",name:C.nombre,telephone:C.tel,address:C.sucursales[0][1],url:location.href});document.head.appendChild(ld);
+</script></body></html>
